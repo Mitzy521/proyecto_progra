@@ -6,3 +6,5 @@ usuario = service.crear_usuario("Usuario")
 #print(usuario)
  
 print(service.obtener_usuarios())
+
+"Hola mundo "
